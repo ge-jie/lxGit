@@ -1,0 +1,20 @@
+name: Hello Actions
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+
+permissions:
+  contents: read
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 输出一段文字
+        run: |
+          echo "Hello, GitHub Actions!"
+          echo "仓库：${{ github.repository }}"
+          echo "触发人：${{ github.actor }}"
