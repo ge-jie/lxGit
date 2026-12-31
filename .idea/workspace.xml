@@ -5,7 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="76b02f99-8714-49de-a67c-07d8ee55a276" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/new.txt" beforeDir="false" afterPath="$PROJECT_DIR$/new.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,7 +48,7 @@
       <workItem from="1798680890592" duration="6000" />
       <workItem from="1798681126706" duration="3000" />
       <workItem from="1798708091488" duration="690000" />
-      <workItem from="1798708806154" duration="24000" />
+      <workItem from="1798708806154" duration="69000" />
     </task>
     <servers />
   </component>
